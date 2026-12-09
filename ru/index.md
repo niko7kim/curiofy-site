@@ -33,10 +33,10 @@ jsonld:
   <h2>Что внутри</h2>
   <p class="sub">Пять разделов, и у каждого своя карта, которая растёт вместе с ребёнком.</p>
   <div class="cards">
-    <div class="card"><div class="dot">🪐</div><h3>Истории</h3><p>Космос, природа, животные, наука, а также культура и традиции Казахстана, России, США и Кореи.</p></div>
+    <div class="card"><div class="dot">🪐</div><h3>Истории</h3><p>Космос, природа, животные, наука, а также культура и традиции Казахстана, России, США, Кореи, Японии, Италии, Англии и Испании.</p></div>
     <div class="card"><div class="dot">⭐</div><h3>Вопросы</h3><p>Короткий квиз после каждой истории. Вместо «неправильно» — мягкая подсказка.</p></div>
     <div class="card"><div class="dot">🗺️</div><h3>Карта прогресса</h3><p>Каждая история зажигает звезду в созвездии, выращивает плод на дереве или раскрашивает флаг.</p></div>
-    <div class="card"><div class="dot">✏️</div><h3>Тетрадка</h3><p>Устный счёт, анаграммы, Струп-тест и «Что лишнее?» на время.</p></div>
+    <div class="card"><div class="dot">✏️</div><h3>Тренажёры</h3><p>Устный счёт, анаграммы, Струп-тест и «Что лишнее?» на время.</p></div>
     <div class="card"><div class="dot">🔊</div><h3>Озвучка</h3><p>Каждую историю можно послушать, поэтому младшие справятся сами.</p></div>
     <div class="card"><div class="dot">🔥</div><h3>Друг-талисман</h3><p>Ребёнок выбирает себе друга — Огонька, Капельку, Росток или Ветерка, — и тот его подбадривает.</p></div>
   </div>
@@ -49,7 +49,7 @@ jsonld:
     <figure><img class="shot" src="/assets/shots/space.jpg" loading="lazy" width="1400" height="1050" alt="Раздел «Космос»: созвездие, которое загорается по мере чтения"><figcaption>Космос: каждая история зажигает звезду</figcaption></figure>
     <figure><img class="shot" src="/assets/shots/story.jpg" loading="lazy" width="1400" height="1050" alt="Страница истории о кольцах Сатурна"><figcaption>История о кольцах Сатурна</figcaption></figure>
     <figure><img class="shot" src="/assets/shots/quiz.jpg" loading="lazy" width="1400" height="1050" alt="Вопрос с четырьмя вариантами ответа"><figcaption>Вопросы после истории</figcaption></figure>
-    <figure><img class="shot" src="/assets/shots/workbook.jpg" loading="lazy" width="1400" height="1050" alt="Тетрадка: устный счёт, анаграммы, Струп-тест, «Что лишнее?»"><figcaption>Тетрадка: задания на время</figcaption></figure>
+    <figure><img class="shot" src="/assets/shots/workbook.jpg" loading="lazy" width="1400" height="1050" alt="Тренажёры: устный счёт, анаграммы, Струп-тест, «Что лишнее?»"><figcaption>Тренажёры: задания на время</figcaption></figure>
   </div>
 </section>
 
