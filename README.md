@@ -8,3 +8,6 @@
 - Support: https://curiofy.app/support/ (ru: https://curiofy.app/ru/support/)
 
 Публикуется из отдельного публичного репозитория (основной репозиторий приватный).
+
+Опубликовать изменения: `tools/site/deploy.sh "что изменилось"` (из корня проекта).
+Репозиторий сайта: https://github.com/niko7kim/curiofy-site

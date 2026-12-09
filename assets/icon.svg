@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8E77FF"/><stop offset="1" stop-color="#5B43D6"/></linearGradient>
+  <radialGradient id="glow" cx="0.5" cy="0.4" r="0.45"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.28"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient></defs>
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <rect width="1024" height="1024" fill="url(#glow)"/>
+  <g transform="translate(512 512) scale(0.84) translate(-512 -556)">
+  <!-- книжка -->
+  <path d="M512 786 C430 744 300 734 170 756 L170 916 C300 894 430 904 512 946 C594 904 724 894 854 916 L854 756 C724 734 594 744 512 786 Z" fill="#E0663F"/>
+  <path d="M512 764 C430 722 300 712 184 734 L184 892 C300 870 430 880 512 924 C594 880 724 870 840 892 L840 734 C724 712 594 722 512 764 Z" fill="#FF8F6B"/>
+  <path d="M512 746 C432 704 312 694 206 714 L206 868 C312 848 432 858 512 902 Z" fill="#FFF8EC"/>
+  <path d="M512 746 C592 704 712 694 818 714 L818 868 C712 848 592 858 512 902 Z" fill="#FFF3DF"/>
+  <path d="M512 746 L512 902" stroke="#E8DCC4" stroke-width="8" stroke-linecap="round"/>
+  <path d="M250 760 C330 748 410 756 470 782 M250 800 C330 788 410 796 470 822 M774 760 C694 748 614 756 554 782 M774 800 C694 788 614 796 554 822" stroke="#E8DCC4" stroke-width="10" stroke-linecap="round" fill="none"/>
+  <!-- волшебная дорожка -->
+  <circle cx="556" cy="690" r="11" fill="#FFFFFF" opacity="0.75"/>
+  <circle cx="590" cy="722" r="8" fill="#FFFFFF" opacity="0.6"/>
+  <circle cx="472" cy="684" r="7" fill="#FFFFFF" opacity="0.6"/>
+  <!-- звезда -->
+  <path d="M512 186 L581.4 340.5 L749.8 358.7 L624.2 472.5 L658.9 638.3 L512 554 L365.1 638.3 L399.8 472.5 L274.2 358.7 L442.6 340.5 Z" fill="#E09A00" stroke="#E09A00" stroke-width="56" stroke-linejoin="round"/>
+  <path d="M512 170 L581.4 324.5 L749.8 342.7 L624.2 456.5 L658.9 622.3 L512 538 L365.1 622.3 L399.8 456.5 L274.2 342.7 L442.6 324.5 Z" fill="#FFC72C" stroke="#FFC72C" stroke-width="56" stroke-linejoin="round"/>
+  <path d="M512 214 L566 334" stroke="#FFE38A" stroke-width="22" stroke-linecap="round" opacity="0.8"/>
+  <ellipse cx="462" cy="424" rx="21" ry="28" fill="#2A1F4D"/>
+  <ellipse cx="562" cy="424" rx="21" ry="28" fill="#2A1F4D"/>
+  <circle cx="469" cy="413" r="7.5" fill="#FFFFFF"/>
+  <circle cx="569" cy="413" r="7.5" fill="#FFFFFF"/>
+  <ellipse cx="424" cy="470" rx="24" ry="14" fill="#FF8FB8"/>
+  <ellipse cx="600" cy="470" rx="24" ry="14" fill="#FF8FB8"/>
+  <path d="M472 474 Q512 510 552 474" stroke="#2A1F4D" stroke-width="14" stroke-linecap="round" fill="none"/>
+  <!-- искорки -->
+  <path d="M214 196 Q214 236 254 236 Q214 236 214 276 Q214 236 174 236 Q214 236 214 196 Z" fill="#FFFFFF"/>
+  <path d="M838 176 Q838 206 868 206 Q838 206 838 236 Q838 206 808 206 Q838 206 838 176 Z" fill="#FFFFFF"/>
+  <path d="M862 488 Q862 512 886 512 Q862 512 862 536 Q862 512 838 512 Q862 512 862 488 Z" fill="#FFFFFF" opacity="0.85"/>
+  <path d="M170 520 Q170 548 198 548 Q170 548 170 576 Q170 548 142 548 Q170 548 170 520 Z" fill="#FFFFFF" opacity="0.85"/>
+</g>
+</svg>
