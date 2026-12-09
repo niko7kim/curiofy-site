@@ -23,7 +23,7 @@ jsonld:
     <p class="lead">Curiofy is an iPad app for curious kids aged 6–12. Short illustrated stories explain why the sky is blue, why Saturn has rings and why zebras have stripes. After each story there is a quiz, and the child lights up a new piece of their map.</p>
     <span class="badge">Coming soon to the App Store</span>
     <ul class="facts">
-      <li>Ages 6–12</li><li>iPad</li><li>Russian and Kazakh</li><li>No ads</li><li>Works offline</li>
+      <li>ages 6–12</li><li>iPad</li><li>Russian and Kazakh</li><li>no ads</li><li>works offline</li>
     </ul>
   </div>
   <img class="shot" src="/assets/shots/home.jpg" width="1400" height="1050" alt="Curiofy home screen: categories shown as planets with progress rings">
