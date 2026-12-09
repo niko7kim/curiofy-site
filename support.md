@@ -21,5 +21,6 @@ Open the settings for parents (after a short adult check) and choose Language.
 Russian and Kazakh are available.
 
 **How do I delete my child's data?**  
-All data is stored only on the iPad. Deleting the app removes it.
+All data is stored only on the iPad. To delete one child's profile, open the settings for
+parents → Child → Delete Profile. Deleting the app removes all data.
 More in the [Privacy Policy](/privacy/).

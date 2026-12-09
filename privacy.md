@@ -52,8 +52,9 @@ Purchases and external links are available in the parents' section after an adul
 
 ## Storing and deleting data
 
-The profile, progress and settings stay on the iPad while you use the app. To delete this
-data from the device, choose "Delete App". If the data was included in an iCloud backup,
+The profile, progress and settings stay on the iPad while you use the app. To delete one
+child's data, open the settings for parents → Child → Delete Profile. To delete all data
+from the device, delete the app. If the data was included in an iCloud backup,
 you can manage that backup in iCloud settings.
 
 ## Contacting support
