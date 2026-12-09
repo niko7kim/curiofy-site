@@ -24,6 +24,7 @@
     .logo { display: flex; align-items: center; gap: 10px; text-decoration: none;
             font: 800 26px/1 'Rubik', 'Nunito', sans-serif; color: var(--ink); letter-spacing: -0.5px; }
     .logo img { width: 40px; height: 40px; border-radius: 10px; box-shadow: 0 2px 6px rgba(91,67,214,.3); }
+    .logo b { font-weight: inherit; }
     .logo span { color: var(--violet); }
     nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 4px 16px; }
     nav a { color: var(--muted); text-decoration: none; font-weight: 700; font-size: 15px; }
@@ -46,7 +47,7 @@
 <body>
   {% if page.lang == 'ru' %}{% assign p = '/ru' %}{% else %}{% assign p = '' %}{% endif %}
   <header>
-    <a class="logo" href="{{ p }}/"><img src="/assets/icon.svg" alt="">Curio<span>fy</span></a>
+    <a class="logo" href="{{ p }}/"><img src="/assets/icon.svg" alt=""><b>Curio<span>fy</span></b></a>
     <nav>
       {% if page.lang == 'ru' %}
         <a href="/ru/support/">Поддержка</a>
