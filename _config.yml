@@ -1,5 +1,8 @@
 title: Curiofy
-description: Stories and activities for curious kids aged 6–12, on iPad.
+description: Curiofy is an iPad app for curious kids aged 6–12. Illustrated stories answer real "why" questions, followed by quizzes, a progress map and brain-training worksheets.
+url: https://curiofy.app
 lang: en
 markdown: kramdown
+plugins:
+  - jekyll-sitemap
 exclude: [README.md]
