@@ -2,7 +2,7 @@
 layout: default
 lang: en
 title: Support
-alt: /ru/support/
+base: "support/"
 permalink: /support/
 ---
 

@@ -3,7 +3,7 @@ layout: default
 lang: en
 title: Privacy Policy
 permalink: /privacy/
-alt: /ru/privacy/
+base: "privacy/"
 ---
 
 **Effective date:** December 9, 2026  

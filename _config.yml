@@ -6,3 +6,8 @@ markdown: kramdown
 plugins:
   - jekyll-sitemap
 exclude: [README.md]
+# Языки сайта: порядок — как в переключателе.
+langs:
+  - { code: en, label: EN, name: English, prefix: "" }
+  - { code: ru, label: RU, name: Русский, prefix: /ru }
+  - { code: kk, label: KZ, name: Қазақша, prefix: /kk }

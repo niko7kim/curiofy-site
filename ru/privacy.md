@@ -3,7 +3,7 @@ layout: default
 lang: ru
 title: Политика конфиденциальности
 permalink: /ru/privacy/
-alt: /privacy/
+base: "privacy/"
 ---
 
 **Дата вступления в силу:** 9 декабря 2026  

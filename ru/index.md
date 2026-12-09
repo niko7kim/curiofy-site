@@ -1,7 +1,7 @@
 ---
 layout: default
 lang: ru
-alt: /
+base: ""
 permalink: /ru/
 wide: true
 seo_title: Curiofy — истории и ответы на детские «почему» для iPad
