@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="{{ page.lang | default: 'en' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} · {% endif %}Curiofy</title>
+  <meta name="description" content="{{ page.description | default: site.description }}">
+  <style>
+    :root { --ink: #1f2430; --muted: #5d6472; --accent: #ff8a3d; --bg: #fffaf3; --line: #efe4d6; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+           color: var(--ink); background: var(--bg); }
+    header, main, footer { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+    header { display: flex; justify-content: space-between; align-items: center; padding-top: 24px; }
+    .logo { font-weight: 800; font-size: 22px; color: var(--ink); text-decoration: none; }
+    .logo span { color: var(--accent); }
+    nav a { color: var(--muted); text-decoration: none; margin-left: 16px; font-size: 15px; }
+    nav a:hover, a { color: var(--accent); }
+    main { padding-top: 32px; padding-bottom: 48px; }
+    h1 { font-size: 34px; line-height: 1.2; margin: 0 0 16px; }
+    h2 { font-size: 22px; margin: 32px 0 8px; }
+    ul { padding-left: 22px; }
+    footer { border-top: 1px solid var(--line); padding-top: 16px; padding-bottom: 32px;
+             color: var(--muted); font-size: 14px; }
+    footer a { color: var(--muted); margin-right: 16px; }
+  </style>
+</head>
+<body>
+  {% if page.lang == 'ru' %}{% assign p = '/ru' %}{% else %}{% assign p = '' %}{% endif %}
+  <header>
+    <a class="logo" href="{{ p }}/">Curio<span>fy</span></a>
+    <nav>
+      {% if page.lang == 'ru' %}
+        <a href="/ru/support/">Поддержка</a>
+        <a href="/ru/privacy/">Конфиденциальность</a>
+      {% else %}
+        <a href="/support/">Support</a>
+        <a href="/privacy/">Privacy</a>
+      {% endif %}
+      {% if page.alt %}<a href="{{ page.alt }}">{% if page.lang == 'ru' %}EN{% else %}RU{% endif %}</a>{% endif %}
+    </nav>
+  </header>
+  <main>
+    {% if page.title %}<h1>{{ page.title }}</h1>{% endif %}
+    {{ content }}
+  </main>
+  <footer>
+    © {{ 'now' | date: '%Y' }} Curiofy · <a href="mailto:hello@curiofy.app">hello@curiofy.app</a>
+  </footer>
+</body>
+</html>
